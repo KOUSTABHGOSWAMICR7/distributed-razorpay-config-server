@@ -39,6 +39,7 @@ spring:
         retries: 3
         spring.json.add.type.headers: false
     consumer:
+      group-id: razorpay-clone-group
       auto-offset-reset: earliest
       enable-auto-commit: false
       key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
